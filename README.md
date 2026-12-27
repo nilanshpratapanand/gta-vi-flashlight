@@ -9,8 +9,9 @@ Trail Light adds a camera-aimed flashlight to **Grand Theft Auto VI (GTA 6) stor
 | Before · Flashlight off | After · Flashlight on |
 | --- | --- |
 | [![Dark porch and ivy-covered house at dusk in GTA VI with the flashlight off](screenshots/gta-vi-flashlight-off.png)](screenshots/gta-vi-flashlight-off.png) | [![Trail Light illuminates the porch railing, ivy and siding with a warm central beam](screenshots/gta-vi-flashlight-on.png)](screenshots/gta-vi-flashlight-on.png) |
+| [![Roadside tree at night with only ambient farm lighting](screenshots/gta-vi-tree-off.png)](screenshots/gta-vi-tree-off.png) | [![Flashlight aimed upward revealing leaves and branches above the player](screenshots/gta-vi-tree-on.png)](screenshots/gta-vi-tree-on.png) |
 
-Select either screenshot to see it at full size.
+Select any screenshot to see it at full size.
 
 ## Installation
 
